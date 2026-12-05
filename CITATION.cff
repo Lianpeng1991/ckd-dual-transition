@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived results, please cite the associated manuscript."
+title: "CKD Dual Transition — Analysis Code, Derived Results and Figures"
+abstract: >-
+  Analysis code, derived results and figure sources for the manuscript
+  "From metabolic risk relay to prolonged morbidity: a dual transition in
+  chronic kidney disease burden across five Asian countries, 1990-2023 -
+  a cross-developmental-stage analysis of GBD 2023", submitted to BMC Public Health.
+authors:
+  - family-names: Zhao
+    given-names: Tingting
+  - family-names: Gang
+    given-names: Li
+  - family-names: Zhang
+    given-names: Lei
+  - family-names: Kou
+    given-names: Luxin
+  - family-names: Xu
+    given-names: Jinquan
+  - family-names: Wang
+    given-names: Xin
+  - family-names: Feng
+    given-names: Xiaochen
+  - family-names: Lian
+    given-names: Peng
+    orcid: "https://orcid.org/0009-0007-9631-3392"
+keywords:
+  - chronic kidney disease
+  - Global Burden of Disease
+  - metabolic risk factors
+  - years lived with disability
+  - sociodemographic index
+  - burden decomposition
+license: MIT
+repository-code: "https://github.com/Lianpeng1991/ckd-dual-transition"
+date-released: "2026-11-20"
+version: "1.0.0"
