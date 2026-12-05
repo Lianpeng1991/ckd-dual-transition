@@ -1,0 +1,194 @@
+{
+ "Japan": {
+  "Deaths": {
+   "loc": "Japan",
+   "measure": "Deaths",
+   "B1990": 21799.0,
+   "B2023": 55962.0,
+   "delta": 34164.0,
+   "pop_growth": 5337.0,
+   "pop_ageing": 40240.0,
+   "epidemiological": -11413.0,
+   "pct_pop": 15.6,
+   "pct_age": 117.8,
+   "pct_epi": -33.4,
+   "sum_check": 0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "Japan",
+   "measure": "DALYs",
+   "B1990": 590027.0,
+   "B2023": 1029611.0,
+   "delta": 439585.0,
+   "pop_growth": 112412.0,
+   "pop_ageing": 564763.0,
+   "epidemiological": -237590.0,
+   "pct_pop": 25.6,
+   "pct_age": 128.5,
+   "pct_epi": -54.0,
+   "sum_check": 0.0,
+   "n_ages": 16
+  }
+ },
+ "Taiwan": {
+  "Deaths": {
+   "loc": "Taiwan",
+   "measure": "Deaths",
+   "B1990": 2771.0,
+   "B2023": 9899.0,
+   "delta": 7127.0,
+   "pop_growth": 2302.0,
+   "pop_ageing": 5399.0,
+   "epidemiological": -573.0,
+   "pct_pop": 32.3,
+   "pct_age": 75.7,
+   "pct_epi": -8.0,
+   "sum_check": 0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "Taiwan",
+   "measure": "DALYs",
+   "B1990": 91663.0,
+   "B2023": 251664.0,
+   "delta": 160001.0,
+   "pop_growth": 63344.0,
+   "pop_ageing": 101815.0,
+   "epidemiological": -5158.0,
+   "pct_pop": 39.6,
+   "pct_age": 63.6,
+   "pct_epi": -3.2,
+   "sum_check": 0.0,
+   "n_ages": 16
+  }
+ },
+ "China": {
+  "Deaths": {
+   "loc": "China",
+   "measure": "Deaths",
+   "B1990": 114653.0,
+   "B2023": 152840.0,
+   "delta": 38187.0,
+   "pop_growth": 57567.0,
+   "pop_ageing": 95013.0,
+   "epidemiological": -114393.0,
+   "pct_pop": 150.8,
+   "pct_age": 248.8,
+   "pct_epi": -299.6,
+   "sum_check": 0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "China",
+   "measure": "DALYs",
+   "B1990": 4178780.0,
+   "B2023": 5026747.0,
+   "delta": 847967.0,
+   "pop_growth": 1942217.0,
+   "pop_ageing": 2274429.0,
+   "epidemiological": -3368678.0,
+   "pct_pop": 229.0,
+   "pct_age": 268.2,
+   "pct_epi": -397.3,
+   "sum_check": 0.0,
+   "n_ages": 16
+  }
+ },
+ "Indonesia": {
+  "Deaths": {
+   "loc": "Indonesia",
+   "measure": "Deaths",
+   "B1990": 18110.0,
+   "B2023": 54686.0,
+   "delta": 36576.0,
+   "pop_growth": 23005.0,
+   "pop_ageing": 8300.0,
+   "epidemiological": 5271.0,
+   "pct_pop": 62.9,
+   "pct_age": 22.7,
+   "pct_epi": 14.4,
+   "sum_check": 0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "Indonesia",
+   "measure": "DALYs",
+   "B1990": 701606.0,
+   "B2023": 2143620.0,
+   "delta": 1442014.0,
+   "pop_growth": 897601.0,
+   "pop_ageing": 247515.0,
+   "epidemiological": 296899.0,
+   "pct_pop": 62.2,
+   "pct_age": 17.2,
+   "pct_epi": 20.6,
+   "sum_check": 0.0,
+   "n_ages": 16
+  }
+ },
+ "Uzbekistan": {
+  "Deaths": {
+   "loc": "Uzbekistan",
+   "measure": "Deaths",
+   "B1990": 1836.0,
+   "B2023": 3888.0,
+   "delta": 2052.0,
+   "pop_growth": 2130.0,
+   "pop_ageing": 410.0,
+   "epidemiological": -488.0,
+   "pct_pop": 103.8,
+   "pct_age": 20.0,
+   "pct_epi": -23.8,
+   "sum_check": 0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "Uzbekistan",
+   "measure": "DALYs",
+   "B1990": 79149.0,
+   "B2023": 158569.0,
+   "delta": 79420.0,
+   "pop_growth": 89194.0,
+   "pop_ageing": 14501.0,
+   "epidemiological": -24276.0,
+   "pct_pop": 112.3,
+   "pct_age": 18.3,
+   "pct_epi": -30.6,
+   "sum_check": -0.0,
+   "n_ages": 16
+  }
+ },
+ "India": {
+  "Deaths": {
+   "loc": "India",
+   "measure": "Deaths",
+   "B1990": 61980.0,
+   "B2023": 119178.0,
+   "delta": 57198.0,
+   "pop_growth": 68125.0,
+   "pop_ageing": 25188.0,
+   "epidemiological": -36115.0,
+   "pct_pop": 119.1,
+   "pct_age": 44.0,
+   "pct_epi": -63.1,
+   "sum_check": -0.0,
+   "n_ages": 16
+  },
+  "DALYs": {
+   "loc": "India",
+   "measure": "DALYs",
+   "B1990": 2687034.0,
+   "B2023": 5241426.0,
+   "delta": 2554392.0,
+   "pop_growth": 2949715.0,
+   "pop_ageing": 730246.0,
+   "epidemiological": -1125570.0,
+   "pct_pop": 115.5,
+   "pct_age": 28.6,
+   "pct_epi": -44.1,
+   "sum_check": -0.0,
+   "n_ages": 16
+  }
+ }
+}

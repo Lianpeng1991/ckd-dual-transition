@@ -1,0 +1,754 @@
+{
+ "joinpoint": {
+  "Japan": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1999,
+     2017
+    ],
+    "bic": -233.4,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1999,
+      "APC": -2.65
+     },
+     {
+      "from": 2000,
+      "to": 2017,
+      "APC": 0.07
+     },
+     {
+      "from": 2018,
+      "to": 2023,
+      "APC": 0.44
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1995,
+     2000
+    ],
+    "bic": -247.96,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1995,
+      "APC": -1.35
+     },
+     {
+      "from": 1996,
+      "to": 2000,
+      "APC": -4.45
+     },
+     {
+      "from": 2001,
+      "to": 2023,
+      "APC": -0.2
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1998,
+     2016
+    ],
+    "bic": -214.92,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1998,
+      "APC": -3.88
+     },
+     {
+      "from": 1999,
+      "to": 2016,
+      "APC": -2.57
+     },
+     {
+      "from": 2017,
+      "to": 2023,
+      "APC": 2.22
+     }
+    ]
+   }
+  },
+  "Taiwan": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1996,
+     2004
+    ],
+    "bic": -239.17,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1996,
+      "APC": -1.04
+     },
+     {
+      "from": 1997,
+      "to": 2004,
+      "APC": 3.76
+     },
+     {
+      "from": 2005,
+      "to": 2023,
+      "APC": 2.33
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1998,
+     2003
+    ],
+    "bic": -258.37,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1998,
+      "APC": -2.71
+     },
+     {
+      "from": 1999,
+      "to": 2003,
+      "APC": 4.73
+     },
+     {
+      "from": 2004,
+      "to": 2023,
+      "APC": 1.32
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1997,
+     2004
+    ],
+    "bic": -219.54,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1997,
+      "APC": -4.9
+     },
+     {
+      "from": 1998,
+      "to": 2004,
+      "APC": 2.2
+     },
+     {
+      "from": 2005,
+      "to": 2023,
+      "APC": 1.0
+     }
+    ]
+   }
+  },
+  "China": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1994,
+     2005
+    ],
+    "bic": -226.66,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1994,
+      "APC": -1.98
+     },
+     {
+      "from": 1995,
+      "to": 2005,
+      "APC": 1.66
+     },
+     {
+      "from": 2006,
+      "to": 2023,
+      "APC": -0.23
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1997,
+     2018
+    ],
+    "bic": -237.85,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1997,
+      "APC": -2.69
+     },
+     {
+      "from": 1998,
+      "to": 2018,
+      "APC": -1.93
+     },
+     {
+      "from": 2019,
+      "to": 2023,
+      "APC": 1.23
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1994,
+     2005
+    ],
+    "bic": -235.89,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1994,
+      "APC": -3.36
+     },
+     {
+      "from": 1995,
+      "to": 2005,
+      "APC": 1.21
+     },
+     {
+      "from": 2006,
+      "to": 2023,
+      "APC": -1.28
+     }
+    ]
+   }
+  },
+  "Indonesia": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1999,
+     2009
+    ],
+    "bic": -247.13,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1999,
+      "APC": 2.43
+     },
+     {
+      "from": 2000,
+      "to": 2009,
+      "APC": 5.11
+     },
+     {
+      "from": 2010,
+      "to": 2023,
+      "APC": 1.72
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     2000,
+     2011
+    ],
+    "bic": -251.62,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2000,
+      "APC": -0.3
+     },
+     {
+      "from": 2001,
+      "to": 2011,
+      "APC": 1.96
+     },
+     {
+      "from": 2012,
+      "to": 2023,
+      "APC": 0.37
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1999,
+     2011
+    ],
+    "bic": -255.47,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1999,
+      "APC": -1.23
+     },
+     {
+      "from": 2000,
+      "to": 2011,
+      "APC": 1.86
+     },
+     {
+      "from": 2012,
+      "to": 2023,
+      "APC": 0.04
+     }
+    ]
+   }
+  },
+  "Uzbekistan": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     2007,
+     2012
+    ],
+    "bic": -189.58,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2007,
+      "APC": 1.65
+     },
+     {
+      "from": 2008,
+      "to": 2012,
+      "APC": -8.46
+     },
+     {
+      "from": 2013,
+      "to": 2023,
+      "APC": 2.34
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     2007,
+     2012
+    ],
+    "bic": -195.48,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2007,
+      "APC": 1.15
+     },
+     {
+      "from": 2008,
+      "to": 2012,
+      "APC": -9.17
+     },
+     {
+      "from": 2013,
+      "to": 2023,
+      "APC": 2.74
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     2004,
+     2011
+    ],
+    "bic": -185.41,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2004,
+      "APC": 0.29
+     },
+     {
+      "from": 2005,
+      "to": 2011,
+      "APC": 0.46
+     },
+     {
+      "from": 2012,
+      "to": 2023,
+      "APC": 1.99
+     }
+    ]
+   }
+  },
+  "India": {
+   "High body-mass index": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     1995,
+     2008
+    ],
+    "bic": -252.3,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 1995,
+      "APC": 2.23
+     },
+     {
+      "from": 1996,
+      "to": 2008,
+      "APC": 6.82
+     },
+     {
+      "from": 2009,
+      "to": 2023,
+      "APC": 0.98
+     }
+    ]
+   },
+   "High fasting plasma glucose": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 1,
+    "breakpoints": [
+     2005
+    ],
+    "bic": -273.21,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2005,
+      "APC": 0.15
+     },
+     {
+      "from": 2006,
+      "to": 2023,
+      "APC": -0.5
+     }
+    ]
+   },
+   "High systolic blood pressure": {
+    "n": 34,
+    "first": 1990,
+    "last": 2023,
+    "k": 2,
+    "breakpoints": [
+     2007,
+     2015
+    ],
+    "bic": -274.66,
+    "segments": [
+     {
+      "from": 1990,
+      "to": 2007,
+      "APC": 0.29
+     },
+     {
+      "from": 2008,
+      "to": 2015,
+      "APC": -2.82
+     },
+     {
+      "from": 2016,
+      "to": 2023,
+      "APC": -0.69
+     }
+    ]
+   }
+  }
+ },
+ "frontier": {
+  "hull": [
+   [
+    0.607,
+    416.38,
+    "India"
+   ],
+   [
+    0.728,
+    236.32,
+    "China"
+   ],
+   [
+    0.876,
+    264.78,
+    "Japan"
+   ]
+  ],
+  "slope": -563.78,
+  "points": [
+   {
+    "loc": "India",
+    "sdi": 0.607,
+    "asdr": 416.38,
+    "frontier_pred": 416.38,
+    "effective_diff": 0.0
+   },
+   {
+    "loc": "Uzbekistan",
+    "sdi": 0.632,
+    "asdr": 595.13,
+    "frontier_pred": 378.88,
+    "effective_diff": 216.24
+   },
+   {
+    "loc": "Indonesia",
+    "sdi": 0.666,
+    "asdr": 768.31,
+    "frontier_pred": 328.64,
+    "effective_diff": 439.67
+   },
+   {
+    "loc": "China",
+    "sdi": 0.728,
+    "asdr": 236.32,
+    "frontier_pred": 236.32,
+    "effective_diff": 0.0
+   },
+   {
+    "loc": "Japan",
+    "sdi": 0.876,
+    "asdr": 264.78,
+    "frontier_pred": 264.78,
+    "effective_diff": 0.0
+   }
+  ],
+  "note": "Lower convex-hull frontier of minimum achievable ASDR given SDI (exploratory, n=5, DEA-style). Effective difference = observed minus frontier ASDR; positive = excess burden beyond best practice."
+ },
+ "dasgupta": {
+  "Japan": {
+   "Deaths": {
+    "loc": "Japan",
+    "measure": "Deaths",
+    "B1990": 21799.0,
+    "B2023": 55962.0,
+    "delta": 34164.0,
+    "pop_growth": 5337.0,
+    "pop_ageing": 40240.0,
+    "epidemiological": -11413.0,
+    "pct_pop": 15.6,
+    "pct_age": 117.8,
+    "pct_epi": -33.4,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "Japan",
+    "measure": "DALYs",
+    "B1990": 590027.0,
+    "B2023": 1029611.0,
+    "delta": 439585.0,
+    "pop_growth": 112412.0,
+    "pop_ageing": 564763.0,
+    "epidemiological": -237590.0,
+    "pct_pop": 25.6,
+    "pct_age": 128.5,
+    "pct_epi": -54.0,
+    "n_ages": 16
+   }
+  },
+  "Taiwan": {
+   "Deaths": {
+    "loc": "Taiwan",
+    "measure": "Deaths",
+    "B1990": 2771.0,
+    "B2023": 9899.0,
+    "delta": 7127.0,
+    "pop_growth": 2302.0,
+    "pop_ageing": 5399.0,
+    "epidemiological": -573.0,
+    "pct_pop": 32.3,
+    "pct_age": 75.7,
+    "pct_epi": -8.0,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "Taiwan",
+    "measure": "DALYs",
+    "B1990": 91663.0,
+    "B2023": 251664.0,
+    "delta": 160001.0,
+    "pop_growth": 63344.0,
+    "pop_ageing": 101815.0,
+    "epidemiological": -5158.0,
+    "pct_pop": 39.6,
+    "pct_age": 63.6,
+    "pct_epi": -3.2,
+    "n_ages": 16
+   }
+  },
+  "China": {
+   "Deaths": {
+    "loc": "China",
+    "measure": "Deaths",
+    "B1990": 114653.0,
+    "B2023": 152840.0,
+    "delta": 38187.0,
+    "pop_growth": 57567.0,
+    "pop_ageing": 95013.0,
+    "epidemiological": -114393.0,
+    "pct_pop": 150.8,
+    "pct_age": 248.8,
+    "pct_epi": -299.6,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "China",
+    "measure": "DALYs",
+    "B1990": 4178780.0,
+    "B2023": 5026747.0,
+    "delta": 847967.0,
+    "pop_growth": 1942217.0,
+    "pop_ageing": 2274429.0,
+    "epidemiological": -3368678.0,
+    "pct_pop": 229.0,
+    "pct_age": 268.2,
+    "pct_epi": -397.3,
+    "n_ages": 16
+   }
+  },
+  "Indonesia": {
+   "Deaths": {
+    "loc": "Indonesia",
+    "measure": "Deaths",
+    "B1990": 18110.0,
+    "B2023": 54686.0,
+    "delta": 36576.0,
+    "pop_growth": 23005.0,
+    "pop_ageing": 8300.0,
+    "epidemiological": 5271.0,
+    "pct_pop": 62.9,
+    "pct_age": 22.7,
+    "pct_epi": 14.4,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "Indonesia",
+    "measure": "DALYs",
+    "B1990": 701606.0,
+    "B2023": 2143620.0,
+    "delta": 1442014.0,
+    "pop_growth": 897601.0,
+    "pop_ageing": 247515.0,
+    "epidemiological": 296899.0,
+    "pct_pop": 62.2,
+    "pct_age": 17.2,
+    "pct_epi": 20.6,
+    "n_ages": 16
+   }
+  },
+  "Uzbekistan": {
+   "Deaths": {
+    "loc": "Uzbekistan",
+    "measure": "Deaths",
+    "B1990": 1836.0,
+    "B2023": 3888.0,
+    "delta": 2052.0,
+    "pop_growth": 2130.0,
+    "pop_ageing": 410.0,
+    "epidemiological": -488.0,
+    "pct_pop": 103.8,
+    "pct_age": 20.0,
+    "pct_epi": -23.8,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "Uzbekistan",
+    "measure": "DALYs",
+    "B1990": 79149.0,
+    "B2023": 158569.0,
+    "delta": 79420.0,
+    "pop_growth": 89194.0,
+    "pop_ageing": 14501.0,
+    "epidemiological": -24276.0,
+    "pct_pop": 112.3,
+    "pct_age": 18.3,
+    "pct_epi": -30.6,
+    "n_ages": 16
+   }
+  },
+  "India": {
+   "Deaths": {
+    "loc": "India",
+    "measure": "Deaths",
+    "B1990": 61980.0,
+    "B2023": 119178.0,
+    "delta": 57198.0,
+    "pop_growth": 68125.0,
+    "pop_ageing": 25188.0,
+    "epidemiological": -36115.0,
+    "pct_pop": 119.1,
+    "pct_age": 44.0,
+    "pct_epi": -63.1,
+    "n_ages": 16
+   },
+   "DALYs": {
+    "loc": "India",
+    "measure": "DALYs",
+    "B1990": 2687034.0,
+    "B2023": 5241426.0,
+    "delta": 2554392.0,
+    "pop_growth": 2949715.0,
+    "pop_ageing": 730246.0,
+    "epidemiological": -1125570.0,
+    "pct_pop": 115.5,
+    "pct_age": 28.6,
+    "pct_epi": -44.1,
+    "n_ages": 16
+   }
+  }
+ }
+}
